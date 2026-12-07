@@ -1,8 +1,25 @@
-# React + Vite
+# Ecommerce Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite frontend application for an e-commerce store.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 18** (`react`, `react-dom`)
+- **React Router** (`react-router-dom`)
+- **Axios** (`axios`)
+- **React Icons** (`react-icons`)
+- **Vite** (`@vitejs/plugin-react-swc`) & **ESLint**
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+## Available Scripts
+
+- `npm run dev` - Start the Vite development server
+- `npm run build` - Build the app for production
+- `npm run lint` - Run ESLint across the project
+- `npm run preview` - Preview the production build locally
